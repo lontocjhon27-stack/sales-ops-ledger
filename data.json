@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T03:59:37.231Z",
+  "generatedAt": "2026-12-12T19:24:16.091Z",
   "windowDays": 7,
   "ok": true,
   "warnings": [
-    "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
     "Failed to fetch custom fields: GHL API 401 on /locations/pcY7ioQLTs15S0hJiOdG/customFields: Invalid Private Integration token",
-    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "Failed to fetch users: GHL API 401 on /users/: Invalid Private Integration token",
+    "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
+    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "No GHL user found matching rep name \"Jen\" -- check users are named/invited as expected.",
     "No GHL user found matching rep name \"Jercori\" -- check users are named/invited as expected.",
     "Custom field \"Primary Goal\" not found in this location -- has SALES | QUALIFICATION / SALES | HANDOFF (items 2-3) been built yet?",
@@ -103,10 +103,6 @@
     }
   },
   "history": [
-    {
-      "t": "2026-11-07T23:44:43.757Z",
-      "closeRate": 0
-    },
     {
       "t": "2026-11-08T03:43:48.590Z",
       "closeRate": 0
@@ -501,6 +497,10 @@
     },
     {
       "t": "2026-12-12T03:59:37.231Z",
+      "closeRate": 0
+    },
+    {
+      "t": "2026-12-12T19:24:16.091Z",
       "closeRate": 0
     }
   ],
@@ -1589,90 +1589,6 @@
       "contact": "Will Occelin",
       "status": "completed",
       "durationSec": 42
-    },
-    {
-      "time": "2026-08-14T18:15:38.989Z",
-      "setter": "Unknown",
-      "contact": "Kaitlyn Kolybakos",
-      "status": "completed",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-14T18:04:48.492Z",
-      "setter": "Unknown",
-      "contact": "Renee Todd",
-      "status": "completed",
-      "durationSec": 35
-    },
-    {
-      "time": "2026-08-14T17:54:45.207Z",
-      "setter": "Unknown",
-      "contact": "Jionte Ferguson",
-      "status": "completed",
-      "durationSec": 33
-    },
-    {
-      "time": "2026-08-14T17:39:27.106Z",
-      "setter": "Unknown",
-      "contact": "Nat Carter",
-      "status": "completed",
-      "durationSec": 37
-    },
-    {
-      "time": "2026-08-14T17:27:09.857Z",
-      "setter": "Unknown",
-      "contact": "Damion Stephens",
-      "status": "completed",
-      "durationSec": 56
-    },
-    {
-      "time": "2026-08-14T17:12:31.649Z",
-      "setter": "Unknown",
-      "contact": "Lakesia Jeffery",
-      "status": "completed",
-      "durationSec": 54
-    },
-    {
-      "time": "2026-08-14T16:59:42.541Z",
-      "setter": "Unknown",
-      "contact": "Rob Anika",
-      "status": "completed",
-      "durationSec": 25
-    },
-    {
-      "time": "2026-08-14T16:41:17.469Z",
-      "setter": "Unknown",
-      "contact": "Cory Sims",
-      "status": "completed",
-      "durationSec": 36
-    },
-    {
-      "time": "2026-08-14T16:26:22.417Z",
-      "setter": "Unknown",
-      "contact": "Myke Johnson",
-      "status": "completed",
-      "durationSec": 69
-    },
-    {
-      "time": "2026-08-14T16:23:18.443Z",
-      "setter": "Unknown",
-      "contact": "Nahaeisha Williams",
-      "status": "completed",
-      "durationSec": 54
-    },
-    {
-      "time": "2026-08-14T16:21:07.607Z",
-      "setter": "Unknown",
-      "contact": "Britney Raheem",
-      "status": "completed",
-      "durationSec": 50
-    },
-    {
-      "time": "2026-08-14T16:14:07.699Z",
-      "setter": "Unknown",
-      "contact": "Deonka Johnson",
-      "status": "completed",
-      "durationSec": 54
     }
   ],
   "cache": {
