@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T20:41:03.709Z",
+  "generatedAt": "2026-12-19T00:01:18.703Z",
   "windowDays": 7,
   "ok": true,
   "warnings": [
+    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
     "Failed to fetch custom fields: GHL API 401 on /locations/pcY7ioQLTs15S0hJiOdG/customFields: Invalid Private Integration token",
-    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "Failed to fetch users: GHL API 401 on /users/: Invalid Private Integration token",
     "No GHL user found matching rep name \"Jen\" -- check users are named/invited as expected.",
     "No GHL user found matching rep name \"Jercori\" -- check users are named/invited as expected.",
@@ -103,10 +103,6 @@
     }
   },
   "history": [
-    {
-      "t": "2026-11-12T12:16:59.520Z",
-      "closeRate": 0
-    },
     {
       "t": "2026-11-12T20:13:28.000Z",
       "closeRate": 0
@@ -501,6 +497,10 @@
     },
     {
       "t": "2026-12-18T20:41:03.709Z",
+      "closeRate": 0
+    },
+    {
+      "t": "2026-12-19T00:01:18.703Z",
       "closeRate": 0
     }
   ],
@@ -1224,76 +1224,6 @@
       "setter": "Jen",
       "contact": "Emerald Ink",
       "status": "completed",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-20T23:45:02.278Z",
-      "setter": "Rianna",
-      "contact": "Taqueena Wilkes",
-      "status": "completed",
-      "durationSec": 8
-    },
-    {
-      "time": "2026-08-20T23:45:02.278Z",
-      "setter": "Unknown",
-      "contact": "Taqueena Wilkes",
-      "status": "completed",
-      "durationSec": 8
-    },
-    {
-      "time": "2026-08-20T22:01:18.794Z",
-      "setter": "Rianna",
-      "contact": "Christian Nobles-turner",
-      "status": "completed",
-      "durationSec": 27
-    },
-    {
-      "time": "2026-08-20T22:01:18.794Z",
-      "setter": "Unknown",
-      "contact": "Christian Nobles-turner",
-      "status": "completed",
-      "durationSec": 27
-    },
-    {
-      "time": "2026-08-20T22:00:27.123Z",
-      "setter": "Jen",
-      "contact": "Michael Matthews",
-      "status": "completed",
-      "durationSec": 10
-    },
-    {
-      "time": "2026-08-20T21:16:13.591Z",
-      "setter": "Jen",
-      "contact": "JUSTIN VAUGHAN",
-      "status": "completed",
-      "durationSec": 34
-    },
-    {
-      "time": "2026-08-20T20:46:05.396Z",
-      "setter": "Jen",
-      "contact": "Cameo Powell",
-      "status": "busy",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-20T20:46:05.396Z",
-      "setter": "Unknown",
-      "contact": "Cameo Powell",
-      "status": "busy",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-20T20:45:57.023Z",
-      "setter": "Jen",
-      "contact": "Cameo Powell",
-      "status": "busy",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-20T20:45:57.023Z",
-      "setter": "Unknown",
-      "contact": "Cameo Powell",
-      "status": "busy",
       "durationSec": null
     }
   ],
