@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T19:35:16.950Z",
+  "generatedAt": "2026-12-19T22:40:57.095Z",
   "windowDays": 7,
   "ok": true,
   "warnings": [
+    "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
     "Failed to fetch users: GHL API 401 on /users/: Invalid Private Integration token",
     "Failed to fetch custom fields: GHL API 401 on /locations/pcY7ioQLTs15S0hJiOdG/customFields: Invalid Private Integration token",
-    "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
     "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "No GHL user found matching rep name \"Jen\" -- check users are named/invited as expected.",
     "No GHL user found matching rep name \"Jercori\" -- check users are named/invited as expected.",
@@ -103,10 +103,6 @@
     }
   },
   "history": [
-    {
-      "t": "2026-11-13T22:19:05.583Z",
-      "closeRate": 0
-    },
     {
       "t": "2026-11-14T02:33:26.532Z",
       "closeRate": 0
@@ -501,6 +497,10 @@
     },
     {
       "t": "2026-12-19T19:35:16.950Z",
+      "closeRate": 0
+    },
+    {
+      "t": "2026-12-19T22:40:57.095Z",
       "closeRate": 0
     }
   ],
@@ -1071,97 +1071,6 @@
       "contact": "Christopher Copeland",
       "status": "completed",
       "durationSec": 40
-    },
-    {
-      "time": "2026-08-21T22:36:47.148Z",
-      "setter": "The Processing Team",
-      "contact": "Charles Robert OConnor",
-      "status": "completed",
-      "durationSec": 194
-    },
-    {
-      "time": "2026-08-21T20:39:51.151Z",
-      "setter": "Jen",
-      "contact": "Kevin Williams",
-      "status": "completed",
-      "durationSec": 89
-    },
-    {
-      "time": "2026-08-21T20:37:05.376Z",
-      "setter": "Jen",
-      "contact": "Sirrene Derrick",
-      "status": "completed",
-      "durationSec": 59
-    },
-    {
-      "time": "2026-08-21T20:37:05.376Z",
-      "setter": "Unknown",
-      "contact": "Sirrene Derrick",
-      "status": "completed",
-      "durationSec": 59
-    },
-    {
-      "time": "2026-08-21T20:26:55.753Z",
-      "setter": "Jen",
-      "contact": "Joey Foty",
-      "status": "completed",
-      "durationSec": 26
-    },
-    {
-      "time": "2026-08-21T20:26:31.252Z",
-      "setter": "Jen",
-      "contact": "Joey Foty",
-      "status": "completed",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-21T20:24:53.757Z",
-      "setter": "Jen",
-      "contact": "Rhamere Coleman",
-      "status": "no-answer",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-21T20:24:53.757Z",
-      "setter": "Unknown",
-      "contact": "Rhamere Coleman",
-      "status": "no-answer",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-21T20:17:48.366Z",
-      "setter": "Jen",
-      "contact": "Magaly Arce",
-      "status": "completed",
-      "durationSec": 55
-    },
-    {
-      "time": "2026-08-21T20:17:48.366Z",
-      "setter": "Unknown",
-      "contact": "Magaly Arce",
-      "status": "completed",
-      "durationSec": 55
-    },
-    {
-      "time": "2026-08-21T19:43:05.579Z",
-      "setter": "The Processing Team",
-      "contact": "Kevian Leary",
-      "status": "completed",
-      "durationSec": 38
-    },
-    {
-      "time": "2026-08-21T19:42:14.648Z",
-      "setter": "The Processing Team",
-      "contact": "Kevian Leary",
-      "status": "completed",
-      "durationSec": 19
-    },
-    {
-      "time": "2026-08-21T19:39:23.220Z",
-      "setter": "Jen",
-      "contact": "Damian Farr Brannon",
-      "status": "completed",
-      "durationSec": null
     }
   ],
   "cache": {
