@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T00:01:18.703Z",
+  "generatedAt": "2026-12-19T05:32:04.806Z",
   "windowDays": 7,
   "ok": true,
   "warnings": [
-    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
     "Failed to fetch custom fields: GHL API 401 on /locations/pcY7ioQLTs15S0hJiOdG/customFields: Invalid Private Integration token",
+    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "Failed to fetch users: GHL API 401 on /users/: Invalid Private Integration token",
     "No GHL user found matching rep name \"Jen\" -- check users are named/invited as expected.",
     "No GHL user found matching rep name \"Jercori\" -- check users are named/invited as expected.",
@@ -103,10 +103,6 @@
     }
   },
   "history": [
-    {
-      "t": "2026-11-12T20:13:28.000Z",
-      "closeRate": 0
-    },
     {
       "t": "2026-11-13T01:17:49.134Z",
       "closeRate": 0
@@ -501,6 +497,10 @@
     },
     {
       "t": "2026-12-19T00:01:18.703Z",
+      "closeRate": 0
+    },
+    {
+      "t": "2026-12-19T05:32:04.806Z",
       "closeRate": 0
     }
   ],
@@ -1218,13 +1218,6 @@
       "contact": "Evelyn Rivera",
       "status": "completed",
       "durationSec": 45
-    },
-    {
-      "time": "2026-08-21T00:09:31.692Z",
-      "setter": "Jen",
-      "contact": "Emerald Ink",
-      "status": "completed",
-      "durationSec": null
     }
   ],
   "cache": {
