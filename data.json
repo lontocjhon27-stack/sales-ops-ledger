@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:54:09.842Z",
+  "generatedAt": "2026-12-22T18:35:34.221Z",
   "windowDays": 7,
   "ok": true,
   "warnings": [
@@ -103,10 +103,6 @@
     }
   },
   "history": [
-    {
-      "t": "2026-11-17T00:35:31.478Z",
-      "closeRate": 0
-    },
     {
       "t": "2026-11-17T08:42:41.101Z",
       "closeRate": 0
@@ -501,6 +497,10 @@
     },
     {
       "t": "2026-12-22T11:54:09.842Z",
+      "closeRate": 0
+    },
+    {
+      "t": "2026-12-22T18:35:34.221Z",
       "closeRate": 0
     }
   ],
@@ -1043,34 +1043,6 @@
       "contact": "Pat Wright",
       "status": "completed",
       "durationSec": 48
-    },
-    {
-      "time": "2026-08-24T17:54:24.940Z",
-      "setter": "Jen",
-      "contact": "Alton Rowe",
-      "status": "completed",
-      "durationSec": 42
-    },
-    {
-      "time": "2026-08-24T17:46:26.612Z",
-      "setter": "Jen",
-      "contact": "Pat Wright",
-      "status": "completed",
-      "durationSec": 56
-    },
-    {
-      "time": "2026-08-24T17:01:02.287Z",
-      "setter": "Rianna",
-      "contact": "Beverley Blake",
-      "status": "completed",
-      "durationSec": 21
-    },
-    {
-      "time": "2026-08-24T16:59:13.589Z",
-      "setter": "Rianna",
-      "contact": "Christopher Copeland",
-      "status": "completed",
-      "durationSec": 40
     }
   ],
   "cache": {
