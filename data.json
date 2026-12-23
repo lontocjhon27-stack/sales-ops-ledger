@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T11:42:27.088Z",
+  "generatedAt": "2026-12-23T18:29:44.651Z",
   "windowDays": 7,
   "ok": true,
   "warnings": [
-    "Failed to fetch users: GHL API 401 on /users/: Invalid Private Integration token",
     "Failed to fetch custom fields: GHL API 401 on /locations/pcY7ioQLTs15S0hJiOdG/customFields: Invalid Private Integration token",
+    "Failed to fetch users: GHL API 401 on /users/: Invalid Private Integration token",
     "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
     "No GHL user found matching rep name \"Jen\" -- check users are named/invited as expected.",
@@ -103,10 +103,6 @@
     }
   },
   "history": [
-    {
-      "t": "2026-11-18T08:45:17.467Z",
-      "closeRate": 0
-    },
     {
       "t": "2026-11-18T17:42:52.420Z",
       "closeRate": 0
@@ -501,6 +497,10 @@
     },
     {
       "t": "2026-12-23T11:42:27.088Z",
+      "closeRate": 0
+    },
+    {
+      "t": "2026-12-23T18:29:44.651Z",
       "closeRate": 0
     }
   ],
@@ -952,34 +952,6 @@
       "contact": "THOMAS HOLLAND",
       "status": "completed",
       "durationSec": 14
-    },
-    {
-      "time": "2026-08-25T16:36:01.411Z",
-      "setter": "Rianna",
-      "contact": "Cindy Leiva",
-      "status": "completed",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-25T16:36:01.411Z",
-      "setter": "Unknown",
-      "contact": "Cindy Leiva",
-      "status": "completed",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-25T16:32:25.186Z",
-      "setter": "Rianna",
-      "contact": "Kierra Craig",
-      "status": "completed",
-      "durationSec": 50
-    },
-    {
-      "time": "2026-08-25T15:19:39.369Z",
-      "setter": "Jercori",
-      "contact": "Dillon Lawrence",
-      "status": "completed",
-      "durationSec": 612
     }
   ],
   "cache": {
