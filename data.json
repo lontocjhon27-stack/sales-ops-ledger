@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T19:31:08.717Z",
+  "generatedAt": "2026-12-26T23:16:12.592Z",
   "windowDays": 7,
   "ok": true,
   "warnings": [
-    "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
-    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "Failed to fetch users: GHL API 401 on /users/: Invalid Private Integration token",
     "Failed to fetch custom fields: GHL API 401 on /locations/pcY7ioQLTs15S0hJiOdG/customFields: Invalid Private Integration token",
+    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
+    "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
     "No GHL user found matching rep name \"Jen\" -- check users are named/invited as expected.",
     "No GHL user found matching rep name \"Jercori\" -- check users are named/invited as expected.",
     "Custom field \"Primary Goal\" not found in this location -- has SALES | QUALIFICATION / SALES | HANDOFF (items 2-3) been built yet?",
@@ -103,10 +103,6 @@
     }
   },
   "history": [
-    {
-      "t": "2026-11-22T09:15:20.214Z",
-      "closeRate": 0
-    },
     {
       "t": "2026-11-22T17:15:49.612Z",
       "closeRate": 0
@@ -502,6 +498,10 @@
     {
       "t": "2026-12-26T19:31:08.717Z",
       "closeRate": 0
+    },
+    {
+      "t": "2026-12-26T23:16:12.592Z",
+      "closeRate": 0
     }
   ],
   "callLogHistory": [
@@ -665,111 +665,6 @@
       "contact": "Codrin Coney",
       "status": "completed",
       "durationSec": null
-    },
-    {
-      "time": "2026-08-28T23:11:08.007Z",
-      "setter": "Unknown",
-      "contact": "Gerald Eric Johnson",
-      "status": "completed",
-      "durationSec": 31
-    },
-    {
-      "time": "2026-08-28T23:10:02.861Z",
-      "setter": "Unknown",
-      "contact": "Connie Murray Thomas",
-      "status": "completed",
-      "durationSec": 7
-    },
-    {
-      "time": "2026-08-28T23:08:45.444Z",
-      "setter": "Unknown",
-      "contact": "Brenda Person-Gates",
-      "status": "completed",
-      "durationSec": 14
-    },
-    {
-      "time": "2026-08-28T23:06:26.166Z",
-      "setter": "Unknown",
-      "contact": "Eddie",
-      "status": "completed",
-      "durationSec": 53
-    },
-    {
-      "time": "2026-08-28T23:04:44.146Z",
-      "setter": "Unknown",
-      "contact": "Dedric",
-      "status": "completed",
-      "durationSec": 39
-    },
-    {
-      "time": "2026-08-28T22:15:26.328Z",
-      "setter": "Unknown",
-      "contact": "Joshua J Webb",
-      "status": "completed",
-      "durationSec": 3
-    },
-    {
-      "time": "2026-08-28T22:14:35.082Z",
-      "setter": "Unknown",
-      "contact": "Irving Bowman",
-      "status": "completed",
-      "durationSec": 4
-    },
-    {
-      "time": "2026-08-28T22:13:40.163Z",
-      "setter": "Unknown",
-      "contact": "Keith Campbell",
-      "status": "completed",
-      "durationSec": 37
-    },
-    {
-      "time": "2026-08-28T22:12:41.652Z",
-      "setter": "Unknown",
-      "contact": "Maurice Cooper",
-      "status": "completed",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-28T22:05:13.656Z",
-      "setter": "Unknown",
-      "contact": "Eric White",
-      "status": "completed",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-28T22:03:50.711Z",
-      "setter": "Unknown",
-      "contact": "Amber Brooks",
-      "status": "completed",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-28T21:43:39.404Z",
-      "setter": "Unknown",
-      "contact": "Mo Rodgers",
-      "status": "completed",
-      "durationSec": 64
-    },
-    {
-      "time": "2026-08-28T21:39:47.384Z",
-      "setter": "Unknown",
-      "contact": "lisa Greenslade",
-      "status": "completed",
-      "durationSec": 52
-    },
-    {
-      "time": "2026-08-28T21:33:25.494Z",
-      "setter": "Unknown",
-      "contact": "Rhiannon Gutierrez",
-      "status": "completed",
-      "durationSec": 10
-    },
-    {
-      "time": "2026-08-28T21:17:30.766Z",
-      "setter": "Unknown",
-      "contact": "Charles Lang",
-      "status": "completed",
-      "durationSec": 9
     }
   ],
   "cache": {
