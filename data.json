@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T21:50:06.715Z",
+  "generatedAt": "2026-12-26T01:57:23.092Z",
   "windowDays": 7,
   "ok": true,
   "warnings": [
     "Failed to fetch users: GHL API 401 on /users/: Invalid Private Integration token",
-    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "Failed to fetch custom fields: GHL API 401 on /locations/pcY7ioQLTs15S0hJiOdG/customFields: Invalid Private Integration token",
+    "Failed to fetch calendars: GHL API 401 on /calendars/: Invalid Private Integration token",
     "Failed to fetch pipelines: GHL API 401 on /opportunities/pipelines: Invalid Private Integration token",
     "No GHL user found matching rep name \"Jen\" -- check users are named/invited as expected.",
     "No GHL user found matching rep name \"Jercori\" -- check users are named/invited as expected.",
@@ -103,10 +103,6 @@
     }
   },
   "history": [
-    {
-      "t": "2026-11-21T09:01:24.427Z",
-      "closeRate": 0
-    },
     {
       "t": "2026-11-21T16:52:31.054Z",
       "closeRate": 0
@@ -502,6 +498,10 @@
     {
       "t": "2026-12-25T21:50:06.715Z",
       "closeRate": 0
+    },
+    {
+      "t": "2026-12-26T01:57:23.092Z",
+      "closeRate": 0
     }
   ],
   "callLogHistory": [
@@ -833,34 +833,6 @@
       "contact": "Clyde A. Long Jr",
       "status": "no-answer",
       "durationSec": null
-    },
-    {
-      "time": "2026-08-27T22:47:29.214Z",
-      "setter": "Unknown",
-      "contact": "Angela McTair",
-      "status": "completed",
-      "durationSec": 18
-    },
-    {
-      "time": "2026-08-27T22:36:12.803Z",
-      "setter": "Unknown",
-      "contact": "Gregory Dixon",
-      "status": "failed",
-      "durationSec": null
-    },
-    {
-      "time": "2026-08-27T22:25:37.026Z",
-      "setter": "Unknown",
-      "contact": "Wilner Sainlot",
-      "status": "completed",
-      "durationSec": 156
-    },
-    {
-      "time": "2026-08-27T22:13:58.964Z",
-      "setter": "Unknown",
-      "contact": "JOELLE SIMON",
-      "status": "completed",
-      "durationSec": 39
     }
   ],
   "cache": {
